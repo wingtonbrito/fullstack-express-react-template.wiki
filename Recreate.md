@@ -13,7 +13,7 @@ Building Steps:
 * cd react
 * mkdir Actions Components Constants Containers Reducers Store Types
 * npm i --save history react-router-dom react-router-redux react react-dom redux react-redux redux-saga jquery toastr bootstrap 
-* npm i --save-dev webpack webpack-dev-server prop-types babel-loader babel-preset-es2015 babel-preset-react babel-core style-loader css-loader sass-loader node-sass react-bootstrap url-loader file-loader extract-text-webpack-plugin chai mocha supertest jest react-test-renderer enzyme enzyme-adapter-react-16 enzyme-to-json extract-text-webpack-plugin
+* npm i --save-dev webpack webpack-dev-server react-hot-loader prop-types babel-loader babel-preset-es2015 babel-preset-react babel-core style-loader css-loader sass-loader node-sass react-bootstrap url-loader file-loader extract-text-webpack-plugin chai mocha supertest jest react-test-renderer enzyme enzyme-adapter-react-16 enzyme-to-json extract-text-webpack-plugin
 
 //Note only keep the client dependencies on package.json "dependencies"
 
